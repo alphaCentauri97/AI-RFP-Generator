@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/home/satyam/Downloads/Project/RFP Generator/wwwroot/generated/.gitkeep",
+      "PackagePath": "staticwebassets/generated/.gitkeep"
+    },
+    {
+      "Id": "/home/satyam/Downloads/Project/RFP Generator/wwwroot/generated/TiffinBoxCustomerVendorApp_PDF_20260528024517.pdf",
+      "PackagePath": "staticwebassets/generated/TiffinBoxCustomerVendorApp_PDF_20260528024517.pdf"
+    },
+    {
+      "Id": "/home/satyam/Downloads/Project/RFP Generator/wwwroot/generated/TiffinBoxCustomerVendorApp_Presentation_20260528024516.pptx",
+      "PackagePath": "staticwebassets/generated/TiffinBoxCustomerVendorApp_Presentation_20260528024516.pptx"
+    },
+    {
+      "Id": "/home/satyam/Downloads/Project/RFP Generator/wwwroot/generated/TiffinBoxCustomerVendorApp_RFP_20260528024516.docx",
+      "PackagePath": "staticwebassets/generated/TiffinBoxCustomerVendorApp_RFP_20260528024516.docx"
+    },
+    {
+      "Id": "/home/satyam/Downloads/Project/RFP Generator/wwwroot/generated/TiffinBoxCustomerVendorApp_SOW_20260528024516.docx",
+      "PackagePath": "staticwebassets/generated/TiffinBoxCustomerVendorApp_SOW_20260528024516.docx"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.RFPForge.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.RFPForge.props",
+      "PackagePath": "build\\RFPForge.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.RFPForge.props",
+      "PackagePath": "buildMultiTargeting\\RFPForge.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.RFPForge.props",
+      "PackagePath": "buildTransitive\\RFPForge.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
